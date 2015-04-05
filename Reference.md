@@ -10,7 +10,7 @@
   * [Embedded Adventures LDP-6432 64x32 1R1G LED Display Panel] (http://www.embeddedadventures.com/datasheets/LDP-6432.pdf)
   * [ATmega48A/PA/88A/PA/168A/PA/328/P datasheet](http://www.atmel.com/dyn/resources/prod_documents/doc8271.pdf)
 
-## Helpful Arduino and AVR documentation and links ##
+## Helpful Arduino and AVR documentation ##
 
   * [Arduino playground - HT1632C](http://www.arduino.cc/playground/Main/HT1632C)
   * [Arduino new forum - Sure Electronics new 32x16 bi-color display: 3216 RG](http://arduino.cc/forum/index.php/topic,50326.0.html)
@@ -21,7 +21,7 @@
   * [AVR035: Efficient C Coding for AVR](http://www.atmel.com/dyn/resources/prod_documents/doc1497.pdf)
   * [AVR Assembler tutorial](http://www.avr-asm-tutorial.net/avr_en/index.html)
 
-## Helpful ChipKIT and PIC32 documentation and links ##
+## Helpful ChipKIT and PIC32 documentation ##
 
   * [Programming PIC32 in C](http://www.abramovbenjamin.net/orcad/Programming_PIC32_in_C.pdf)
 
