@@ -8,7 +8,8 @@
   * [Sure Electronics DP14211 P7.62 32X16 RG datasheet](http://www.sure-electronics.net/download/DE-DP14211_Ver1.1_EN.pdf)
   * [Sure Electronics DE-DP030 64x32 RG datasheet](http://sure-electronics.net/mcu,display/DE-DP030-Ver1.0-EN.pdf)
   * [Embedded Adventures LDP-6432 64x32 1R1G LED Display Panel] (http://www.embeddedadventures.com/datasheets/LDP-6432.pdf)
-  * [ATmega48A/PA/88A/PA/168A/PA/328/P datasheet](http://www.atmel.com/dyn/resources/prod_documents/doc8271.pdf)
+  * [ATmega48A/PA/88A/PA/168A/PA/328/P datasheet summary](http://www.atmel.com/Images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Summary.pdf)
+  * [ATmega48A/PA/88A/PA/168A/PA/328/P datasheet complete](http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf)
 
 ## Helpful Arduino and AVR documentation ##
 
