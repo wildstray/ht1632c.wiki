@@ -111,38 +111,3 @@ void putbitmap(int x, int y, prog_uint16_t *bitmap, byte w, byte h, byte color);
 **fill()** boundary flood fill of color **color** starting from **x, y**.
 
 **putbitmap()** puts a bitmap of color **color**, of width **w** and height **h**, in the coordinates **x, y**. Bitmap is supposed to be > 8 pixel wide, stored in PROGMEM.
-
-## Hardware documentation (HT1632C, AVR, etc.) ##
-
-  * [HT1632C datasheet](http://www.adafruit.com/datasheets/ht1632cv120.pdf)
-  * [74164 SIPO Shift Register datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000272.pdf)
-  * [Sure Electronics DP14112 P4 32X16 RG datasheet](http://www.sure-electronics.net/download/DE-DP14112_Ver1.1_EN.pdf)
-  * [Sure Electronics DP14211 P7.62 32X16 RG datasheet](http://www.sure-electronics.net/download/DE-DP14211_Ver1.1_EN.pdf)
-  * [ATmega48A/PA/88A/PA/168A/PA/328/P datasheet](http://www.atmel.com/dyn/resources/prod_documents/doc8271.pdf)
-
-## Helpful Arduino and AVR documentation and links ##
-
-  * [Ardunio playground - HT1632C](http://www.arduino.cc/playground/Main/HT1632C)
-  * [Arduino new forum - Sure Electronics new 32x16 bi-color display: 3216 RG](http://arduino.cc/forum/index.php/topic,50326.0.html)
-  * [Arduino old forum - SureElectronics 3216 Led Matrix](http://www.arduino.cc/cgi-bin/yabb2/YaBB.pl?num=1292604415/0)
-  * [Arduino old forum - Arduino to 384 LED display module (MCU Interface)](http://www.arduino.cc/cgi-bin/yabb2/YaBB.pl?num=1225239439/all)
-  * [Arduino Language Reference](http://arduino.cc/en/Reference/HomePage)
-  * [AVR libc](http://www.nongnu.org/avr-libc/)
-  * [AVR035: Efficient C Coding for AVR](http://www.atmel.com/dyn/resources/prod_documents/doc1497.pdf)
-  * [AVR Assembler tutorial](http://www.avr-asm-tutorial.net/avr_en/index.html)
-
-## Helpful ChipKIT and PIC32 documentation and links ##
-
-  * [Programming PIC32 in C](http://www.abramovbenjamin.net/orcad/Programming_PIC32_in_C.pdf)
-
-## Helpful C language documentation ##
-  * [The C Programming Language - Brian Kernighan and Dennis Ritchie, Second Edition](http://www.cimat.mx/ciencia_para_jovenes/bachillerato/libros/%5BKernighan-Ritchie%5DThe_C_Programming_Language.pdf)
-  * [Oxford University - Programming in C](http://profesores.fi-b.unam.mx/cintia/l922.pdf)
-  * [C++ Language Tutorial](http://www.cplusplus.com/files/tutorial.pdf)
-  * [Bresenham's algorithms for graphic primitives](http://members.chello.at/easyfilter/bresenham.html)
-
-## Helpful documentation on SCMs ##
-  * [Version control with Subversion](http://svnbook.red-bean.com/index.en.html)
-  * [Controllo di versione con Subversion (Italian)](http://svnbook.red-bean.com/)
-  * [Mercurial: The Definitive Guide](http://hgbook.red-bean.com/)
-  * [Mercurial: la guida definitiva (Italian)](http://gpiancastelli.altervista.org/hgbook-it/)
